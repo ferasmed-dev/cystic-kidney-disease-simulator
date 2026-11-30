@@ -110,7 +110,7 @@ const es = {
   ref: [['FG normal', '≥ 90 mL/min/1,73 m²'], ['TKV normal (ambos riñones)', '~200–450 mL'], ['Ravine < 30 años', '≥ 2 quistes (uni o bilaterales)'],
     ['Ravine 30–59 años', '≥ 2 quistes en cada riñón'], ['Ravine ≥ 60 años', '≥ 4 quistes en cada riñón'], ['PQRAD: IRT', '~54 años (PKD1)'],
     ['Nefronoptisis: IRT', '< 20 años'], ['Quistes simples', '10 % (50–70 años) · 20–30 % (> 70)'], ['Calciuria', '< 250–300 mg/24 h'], ['Gradiente portal', '1–5 mmHg (> 10: HT portal)']],
-  schem: { fg: 'FG', aria: 'Esquema de un riñón con sus quistes', rinon: 'Riñón', cortex: 'corteza', medulla: 'médula', cyst: 'quiste', ccr: 'carcinoma de células claras', aml: 'angiomiolipoma', stone: 'cálculo',
+  schem: { fg: 'FG', zoomCell: 'Célula tubular: cilio y AMPc', cilio: 'cilio primario', zoomTub: 'Túbulo → quiste', ampc: 'AMPc', aria: 'Esquema de un riñón con sus quistes', rinon: 'Riñón', cortex: 'corteza', medulla: 'médula', cyst: 'quiste', ccr: 'carcinoma de células claras', aml: 'angiomiolipoma', stone: 'cálculo',
     liverFib: 'Hígado: fibrosis congénita', liverCyst: 'Hígado: posibles quistes',
     loc: { colector: 'Túbulo colector', corticomedular: 'Unión córtico-medular', distal: 'Túbulo distal / colector', tumor: 'Quistes + tumor', difuso: 'Proximal y distal, difuso' } },
 };
@@ -224,7 +224,7 @@ const en = {
   ref: [['Normal GFR', '≥ 90 mL/min/1.73 m²'], ['Normal TKV (both kidneys)', '~200–450 mL'], ['Ravine < 30 years', '≥ 2 cysts (unilateral or bilateral)'],
     ['Ravine 30–59 years', '≥ 2 cysts in each kidney'], ['Ravine ≥ 60 years', '≥ 4 cysts in each kidney'], ['ADPKD: ESRD', '~54 years (PKD1)'],
     ['Nephronophthisis: ESRD', '< 20 years'], ['Simple cysts', '10 % (age 50–70) · 20–30 % (> 70)'], ['Urinary calcium', '< 250–300 mg/24 h'], ['Portal gradient', '1–5 mmHg (> 10: portal HTA)']],
-  schem: { fg: 'GFR', aria: 'Diagram of a kidney with its cysts', rinon: 'Kidney', cortex: 'cortex', medulla: 'medulla', cyst: 'cyst', ccr: 'clear-cell carcinoma', aml: 'angiomyolipoma', stone: 'stone',
+  schem: { fg: 'GFR', zoomCell: 'Tubular cell: cilium and cAMP', cilio: 'primary cilium', zoomTub: 'Tubule → cyst', ampc: 'cAMP', aria: 'Diagram of a kidney with its cysts', rinon: 'Kidney', cortex: 'cortex', medulla: 'medulla', cyst: 'cyst', ccr: 'clear-cell carcinoma', aml: 'angiomyolipoma', stone: 'stone',
     liverFib: 'Liver: congenital fibrosis', liverCyst: 'Liver: possible cysts',
     loc: { colector: 'Collecting duct', corticomedular: 'Cortico-medullary junction', distal: 'Distal tubule / collecting duct', tumor: 'Cysts + tumour', difuso: 'Proximal and distal, diffuse' } },
 };
